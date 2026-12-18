@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.2](https://github.com/emon5122/scalerunnergh/compare/v1.5.1...v1.5.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* **runner:** upgrade Ubuntu packages during image build ([#16](https://github.com/emon5122/scalerunnergh/issues/16)) ([0810d19](https://github.com/emon5122/scalerunnergh/commit/0810d1967c781dc7d71e6fbe78cfdbda9dbac265))
+
 ## [1.5.1](https://github.com/emon5122/scalerunnergh/compare/v1.5.0...v1.5.1) (2026-11-24)
 
 
