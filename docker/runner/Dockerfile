@@ -13,7 +13,9 @@ ARG RUNNER_VERSION=2.338.2
 ARG RUNNER_SHA256_AMD64=baebf204307bac6193480852732f0aba2ae97b6c5597c244f4d5558390147c40
 ARG RUNNER_SHA256_ARM64=670adb2f268fe21dcbb58b3db0e0aa9d5b3bddfe2c651481336e561ff86de945
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+RUN apt-get update \
+    && apt-get upgrade -y --no-install-recommends \
+    && apt-get install -y --no-install-recommends \
         ca-certificates curl git git-lfs gnupg jq unzip zip xz-utils zstd tar \
         openssh-client build-essential pkg-config iptables \
     && install -m 0755 -d /etc/apt/keyrings \
